@@ -8,7 +8,12 @@
 >>Site Supervisor: Rebecca Doll, MLIS 
 
 >>Summer 2016  
+  
+  
+  
 
 ####Introduction  
+  
+  
 
 ####<a name="objectives">Objectives</a>
