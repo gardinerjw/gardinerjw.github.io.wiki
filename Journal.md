@@ -1,4 +1,4 @@
-###Week 1#
+###<a name="week1">Week 1</a>#
 ####June 28, Day 1, Week 1, 8:50-5 w/ 1 hr lunch break#
 Started the day off with HR[*](#footnote) finishing up my hiring paperwork and setting up my email and intranet access. My supervisor came down to meet me at the security desk of the employee entrance. She took me up to the department and showed me around the layout of the office and introduced me to the other people who were here. Michael is the head of the department and we three will have a meeting tomorrow about the vision for the project I’ll be working on as part of my internship. I think this meeting will likely include pinning down my major activities, so I plan to review the objectives worked out in the planning stages of the internship, so that in combination with what I’ve learned in my training today and what the department needs to be done - we can come up with something mutually beneficial and that can be boiled down into achievable objectives for the internship.
 
@@ -23,7 +23,7 @@ I also started some draft documents today. One document is of overlapping terms 
 
 ---
 
-###Week 2#
+###<a name="week2">Week 2</a>#
 ####July 5, Day 4, 8:45-5# 
 I started off my day by jumping back into the object records in the American Art department that have blank Classifications and Media/Material fields. As with last week, I would frequently look at AAT to check a term, but I also have a couple of instances where I would look up a database on a specific topic, like wood, to try to find the most common term in use and how I would find it in AAT. In some cases I could find a USE/UF situation, but in others, I had to go to a much broader term because the AAT did not include the species name or any variation of a common name. Going through the lists of indexed terms in CITI, I found some simple typos, and was able to fix those too.  Going through these processes made me wonder if mapping is something that I can do as part of this project or if it is way down the road as part of the Collections redesign. Becca mentioned that our terms do not need to exactly match AAT so long as they are clear enough to be mapped – for instance AAT has almost all its Object Facet terms in plural form, e.g. vessels, where CITI uses a singular form, e.g. vessel.
 
