@@ -1,6 +1,6 @@
-[About the Internship](https://github.com/gardinerjw/gardinerjw.github.io/wiki/About)
+[About the Internship](https://github.com/gardinerjw/gardinerjw.github.io/wiki/About-the-Internship)
 
-[Objectives](https://github.com/gardinerjw/gardinerjw.github.io/wiki/About/#objectives)
+[Objectives](https://github.com/gardinerjw/gardinerjw.github.io/wiki/About-the-Internship/#objectives)
 
 [Projects](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects)  
 >[Guide to Adding Values in Indexed Terms Fields](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects/#guide)  
