@@ -1,4 +1,8 @@
-Project
+About the Internship
+
+Projects  
+>[Guide to Adding Values in Indexed Terms Fields]  
+>[Demonstrating Benefits: Sample Group of Objects]
 
 Assessment
 
