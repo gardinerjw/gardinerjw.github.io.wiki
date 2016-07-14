@@ -1,8 +1,10 @@
-About the Internship
+[About the Internship](https://github.com/gardinerjw/gardinerjw.github.io/wiki/About)
 
-Projects  
->[Guide to Adding Values in Indexed Terms Fields]  
->[Demonstrating Benefits: Sample Group of Objects]
+[Objectives](https://github.com/gardinerjw/gardinerjw.github.io/wiki/About/#objectives)
+
+[Projects](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects)  
+>[Guide to Adding Values in Indexed Terms Fields](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects/#guide)  
+>[Demonstrating Benefits: Sample Group of Objects]((https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects/#pitch)
 
 Assessment
 
