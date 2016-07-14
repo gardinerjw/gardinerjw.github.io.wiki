@@ -6,3 +6,5 @@
 >>[Art Institute of Chicago](http://www.artic.edu)  
 >>Department of Digital Experience  
 >>Site Supervisor: Rebecca Doll, MLIS 
+
+>>Summer 2016
