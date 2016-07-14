@@ -4,7 +4,7 @@
 
 [Projects](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects)  
 >[Guide to Adding Values in Indexed Terms Fields](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects/#guide)  
->[Demonstrating Benefits: Sample Group of Objects]((https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects/#pitch)
+>[Demonstrating Benefits: Sample Group of Objects](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Projects/#pitch)
 
 Assessment
 
