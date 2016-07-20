@@ -10,4 +10,7 @@ Assessment
 
 [Journal](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Journal)  
 >[Week 1](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Journal#week1)  
->[Week 2](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Journal#week2)
+>[Week 2](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Journal#week2)  
+>[Week 3](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Journal#week3)  
+>[Week 4](https://github.com/gardinerjw/gardinerjw.github.io/wiki/Journal#week4)  
+
