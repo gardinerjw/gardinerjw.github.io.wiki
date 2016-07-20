@@ -13,6 +13,7 @@
   
 
 ####Introduction  
+For the culminating experience to my MLIS, I am completing an internship at the Art Institute of Chicago in the Department of Digital Experience (formerly ...and Access). At the Art Institute, this department is in charge of maintaining object records for the museum collection and working with Information Services and Information Technology departments to maintain and improve the systems for doing this. The department also works with curatorial and education departments to create any interactive elements they want to incorporate into exhibits - within gallery spaces, via the museum website, and through mobile applications. The department works at an interesting intersection of metadata, digital libraries and initiatives, and museum work. I hope to gain insights into this cross-over work and how it is improving the experience of museum visitors and enriching their access to collections.    
   
   
 
